@@ -1,0 +1,2 @@
+Exact integrated variances: 54
+Sequential and batch replays: 90
